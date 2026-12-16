@@ -13,6 +13,7 @@ shloka_source = "Ṛgveda 1.164.45"
 # the home page (scripts/build-site.py): the pitch and three ideas
 lead = "Write once, post to X and LinkedIn."
 more = "vaikhari is posting from the terminal: write once, see a live preview of each site, keep drafts, schedule them, and let an agent draft for you. Free."
+still = "assets/tour/still.webp"   # on M82, demo data (until its tour is made)
 
 [[ideas]]
 title = "A live preview of each"
