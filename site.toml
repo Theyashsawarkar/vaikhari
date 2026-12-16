@@ -9,3 +9,22 @@ logo = "assets/logo.svg"
 shloka = "चत्वारि वाक् परिमिता पदानि तानि विदुर्ब्राह्मणा ये मनीषिणः ।\nगुहा त्रीणि निहिता नेङ्गयन्ति तुरीयं वाचो मनुष्या वदन्ति ॥"
 shloka_meaning = "Speech has four measures. Three lie hidden and do not stir; the fourth is what people speak."
 shloka_source = "Ṛgveda 1.164.45"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Write once, post to X and LinkedIn."
+more = "vaikhari is posting from the terminal: write once, see a live preview of each site, keep drafts, schedule them, and let an agent draft for you. Free."
+
+[[ideas]]
+title = "A live preview of each"
+text = "How it will look on X and on LinkedIn, as you type."
+icon = "eye"
+
+[[ideas]]
+title = "Drafts and a schedule"
+text = "Write now, post at the right time."
+icon = "live"
+
+[[ideas]]
+title = "An agent drafts"
+text = "Ask for a draft and edit it, or don't."
+icon = "agent"
