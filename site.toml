@@ -29,3 +29,9 @@ icon = "live"
 title = "An agent drafts"
 text = "Ask for a draft and edit it, or don't."
 icon = "agent"
+
+# Retired from Vayu (2026-12-17): the page stays for anyone who still wants vaikhari.
+[retired]
+by = "kirti"
+by_name = "Kīrti"
+why = "[Kīrti](https://kirti.theyashsawarkar.dev/) now writes and schedules the posts to X and LinkedIn by itself."

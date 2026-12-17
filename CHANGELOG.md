@@ -4,6 +4,7 @@ Newest first. Releases are tags (`vX.Y.Z`) with `Version` in internal/app/app.go
 
 ## Unreleased
 
+- **Retired from Vayu**: [Kīrti](https://kirti.theyashsawarkar.dev/) now writes and schedules the posts to X and LinkedIn by itself. The site and the code stay for anyone who still wants vaikhari.
 - Website: pranali joins the family list in the footer; the site builder passes ruff.
 - The website, closer to Vayu's own: the tool's screenshot blurred behind the page, a centred hero with the logo and the verse, the page you're on as the white pill, glass "On this page" and footer panels, releases as cards. No glow behind the logo, no coloured line beside the verse.
 - **Spatial look**: rounder cards and controls; without varna, Vayu's Spatial colours.

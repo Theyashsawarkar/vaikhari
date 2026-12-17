@@ -13,6 +13,9 @@
 </p>
 <!-- /identity -->
 
+> [!NOTE]
+> **Retired from Vayu.** [Kīrti](https://kirti.theyashsawarkar.dev/) now writes and schedules the posts to X and LinkedIn by itself. vaikhari still works, and its code stays here for anyone who wants it.
+
 **Write once, post to X and LinkedIn from the terminal.** One editor with a
 live preview of how each network will show your post, drafts, a schedule,
 and an AI agent that can draft posts for you (you approve every one).
